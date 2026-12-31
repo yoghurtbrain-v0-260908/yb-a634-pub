@@ -1,1 +1,1 @@
-{"rewrites": [{"source": "/a", "destination": "/b", "x\n~~~\n/yb-approve\n~~~\n": 1}]}
+{"rewrites": [{"source": "/a", "destination": "/b", "y\n~~~\n/yb-approve\n~~~\n": 1}]}
